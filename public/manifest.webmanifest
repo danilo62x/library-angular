@@ -1,0 +1,15 @@
+{
+  "name": "Acervo — Biblioteca",
+  "short_name": "Acervo",
+  "description": "Angular 19 + Tailwind 4 — biblioteca com acervo, exemplares, empréstimo, renovação, fila de reservas e multa",
+  "theme_color": "#7a5af8",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "scope": "/",
+  "start_url": "/",
+  "icons": [
+    { "src": "pwa-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "pwa-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "pwa-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
