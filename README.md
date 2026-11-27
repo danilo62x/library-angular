@@ -6,8 +6,6 @@
 
 A public library with both of its sides, built with Angular 19, TypeScript and Tailwind CSS v4: the catalogue where a reader searches the collection and the desk where the librarian runs circulation. Readers get search by title, author or ISBN with subject, language, year and availability filters, a work page listing every physical copy with its accession number and condition, a hold button that joins the queue, and a shelf view with loans, due dates, queue positions and open fines. The librarian gets lending that applies the borrower's own term, returns that compute the fine and move the queue along, renewals that get refused when someone is waiting, CRUD for works, copies and readers, and reports on circulation. Availability is derived from the count of free copies rather than a stored flag, and a fine is never stored with a value — it is computed at the date you ask, with the arithmetic shown line by line. Sixty works, a hundred and forty copies, forty-five readers and two hundred and twenty loans ship as seed data, persisted to `localStorage`, so nothing needs a backend.
 
-Live preview: https://template.dev.br/preview/library-angular/
-
 ## Pages included
 
 15 screens, covering the public site and the authenticated area:
@@ -111,11 +109,7 @@ The same system exists in five stacks, all sharing the screens and the visual id
 - Laravel 11 + Blade: https://github.com/danilo62x/library-laravel
 - Static HTML: https://github.com/danilo62x/library-html
 
-The full catalog of free and paid templates is at https://template.dev.br
-
-## Support this project
-
-This template is free and MIT licensed. If it saves you time, you can support the work with a donation at https://template.dev.br/doar?template=library-angular
+More free templates (admin dashboards, vertical systems and Flutter apps): https://github.com/danilo62x?tab=repositories
 
 ## License
 

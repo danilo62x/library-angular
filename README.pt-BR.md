@@ -6,8 +6,6 @@
 
 Uma biblioteca pública com os dois lados, feita em Angular 19, TypeScript e Tailwind CSS v4: o acervo onde o leitor busca e o balcão onde o bibliotecário conduz a circulação. Quem consulta encontra busca por título, autor ou ISBN com filtros de assunto, idioma, ano e disponibilidade, a ficha da obra com a lista de exemplares (número de tombo e situação de cada um), botão de reserva que entra na fila, e uma estante com empréstimos, prazos, posição na fila e multas em aberto. O bibliotecário tem empréstimo que aplica o prazo do perfil do leitor, devolução que calcula a multa e faz a fila andar, renovação recusada quando há reserva, CRUD de obras, exemplares e leitores, e relatórios de circulação. A disponibilidade sai da contagem de exemplares livres, não de um campo gravado, e a multa nunca é gravada com valor — é calculada na data consultada, com a memória do cálculo linha a linha. Sessenta obras, cento e quarenta exemplares, quarenta e cinco leitores e duzentos e vinte empréstimos vêm como dados de exemplo, persistidos em `localStorage`, sem backend nenhum.
 
-Prévia ao vivo: https://template.dev.br/preview/library-angular/
-
 ## Telas incluídas
 
 15 telas, cobrindo o site público e a área autenticada:
@@ -111,11 +109,7 @@ O mesmo sistema existe em cinco tecnologias, com as mesmas telas e a mesma ident
 - Laravel 11 + Blade: https://github.com/danilo62x/library-laravel
 - HTML estático: https://github.com/danilo62x/library-html
 
-O catálogo completo, de templates grátis e pagos, está em https://template.dev.br
-
-## Apoie este projeto
-
-Este template é gratuito e licenciado sob MIT. Se ele te poupou tempo, você pode apoiar o trabalho com uma doação em https://template.dev.br/doar?template=library-angular
+Mais templates gratuitos (painéis admin, sistemas por segmento e apps Flutter): https://github.com/danilo62x?tab=repositories
 
 ## Licença
 
